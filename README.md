@@ -69,17 +69,33 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "target": "string",
-  "url": "https://example.com/...",
-  "total_agents": 0,
+  "target": "Austin, TX",
+  "url": "https://www.trulia.com/for_sale/Austin,TX/",
+  "total_agents": 3,
   "agents": [
     {
-      "agent_name": "string",
-      "broker_name": "string",
-      "phone": "string",
-      "listing_address": "string",
-      "listing_price": "string",
-      "listing_url": "https://example.com/..."
+      "agent_name": "Nicholas Bludau",
+      "broker_name": "Austin Marketing + Development",
+      "phone": "+1 555-0100",
+      "listing_address": "2016 Dinsdale Ln",
+      "listing_price": "$389,000",
+      "listing_url": "https://www.trulia.com/home/2016-dinsdale-ln-austin-tx-78741-145654947"
+    },
+    {
+      "agent_name": "Gary DePinto",
+      "broker_name": "Metro 512 Realty",
+      "phone": "+1 555-0100",
+      "listing_address": "10204A Oak Grove Cir",
+      "listing_price": "$599,999",
+      "listing_url": "https://www.trulia.com/home/10204a-oak-grove-cir-austin-tx-78736-467093038"
+    },
+    {
+      "agent_name": "Darsh Parikh",
+      "broker_name": "Compass RE Texas, LLC",
+      "phone": "+1 555-0100",
+      "listing_address": "1414 Karen Ave #2",
+      "listing_price": "$1,300,000",
+      "listing_url": "https://www.trulia.com/home/1414-karen-ave-2-austin-tx-78757-467092745"
     }
   ],
   "_metadata": {
@@ -125,38 +141,119 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "query": "string",
-  "url": "https://example.com/...",
-  "listing_type": "string",
-  "total_results": 0,
+  "query": "Austin, TX",
+  "url": "https://www.trulia.com/for_sale/Austin,TX/",
+  "listing_type": "sale",
+  "total_results": 40,
   "results": [
     {
-      "zpid": "1234567890",
-      "url": "https://example.com/...",
-      "title": "string",
+      "zpid": "67391713",
+      "url": "https://www.trulia.com/home/10221-signal-hill-rd-austin-tx-78737-67391713",
+      "title": "10221 Signal Hill Rd, Austin, TX 78737",
       "address": {
-        "street_address": "string",
-        "city": "string",
-        "state": "string",
-        "zip_code": "string",
-        "full_address": "string"
+        "street_address": "10221 Signal Hill Rd",
+        "city": "Austin",
+        "state": "TX",
+        "zip_code": "78737",
+        "full_address": "10221 Signal Hill Rd, Austin, TX 78737"
       },
-      "price": "string",
-      "price_value": 0.0,
+      "price": "$559,000",
+      "price_value": 559000,
       "currency": "USD",
-      "price_per_square_foot": "string",
-      "property_type": "string",
-      "bedrooms": "string",
-      "bathrooms": "string",
-      "square_footage": "string",
-      "lot_size": "string",
+      "price_per_square_foot": "$417/sqft",
+      "property_type": "SINGLE_FAMILY_HOME",
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "square_footage": "1,338 sqft",
+      "lot_size": "1.09 acres",
       "tags": [
-        "string"
+        "NEW - 17 HRS AGO",
+        "FORECLOSURE",
+        "BANK OWNED",
+        "3D VIEW",
+        "1.09 ACRES"
       ],
-      "primary_photo": "https://example.com/...",
+      "primary_photo": {
+        "small": "https://www.trulia.com/pictures/thumbs_3/zillowstatic/fp/81e8d7bc5fc826334392061f02a05749-full.jpg",
+        "medium": "https://www.trulia.com/pictures/thumbs_4/zillowstatic/fp/81e8d7bc5fc826334392061f02a05749-full.jpg",
+        "__typename": "MEDIA_ImageResource",
+        "large": "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/81e8d7bc5fc826334392061f02a05749-full.jpg"
+      },
       "coordinates": {
-        "latitude": 0.0,
-        "longitude": 0.0
+        "latitude": 30.18455,
+        "longitude": -97.96045
+      }
+    },
+    {
+      "zpid": "29346905",
+      "url": "https://www.trulia.com/home/1704-carlotta-ln-austin-tx-78733-29346905",
+      "title": "1704 Carlotta Ln, Austin, TX 78733",
+      "address": {
+        "street_address": "1704 Carlotta Ln",
+        "city": "Austin",
+        "state": "TX",
+        "zip_code": "78733",
+        "full_address": "1704 Carlotta Ln, Austin, TX 78733"
+      },
+      "price": "$1,046,000",
+      "price_value": 1046000,
+      "currency": "USD",
+      "price_per_square_foot": "$396/sqft",
+      "property_type": "SINGLE_FAMILY_HOME",
+      "bedrooms": "Studio",
+      "bathrooms": 3,
+      "square_footage": "2,636 sqft",
+      "lot_size": "1.06 acres",
+      "tags": [
+        "NEW - 21 HRS AGO",
+        "AUCTION",
+        "1.06 ACRES"
+      ],
+      "primary_photo": {
+        "small": "https://www.trulia.com/pictures/thumbs_3/zillowstatic/fp/a85768f42c4e068cb9b8a2e3d10e30d7-full.jpg",
+        "medium": "https://www.trulia.com/pictures/thumbs_4/zillowstatic/fp/a85768f42c4e068cb9b8a2e3d10e30d7-full.jpg",
+        "__typename": "MEDIA_ImageResource",
+        "large": "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/a85768f42c4e068cb9b8a2e3d10e30d7-full.jpg"
+      },
+      "coordinates": {
+        "latitude": 30.343798,
+        "longitude": -97.87032
+      }
+    },
+    {
+      "zpid": "29502820",
+      "url": "https://www.trulia.com/home/7504-elm-forest-rd-austin-tx-78745-29502820",
+      "title": "7504 Elm Forest Rd, Austin, TX 78745",
+      "address": {
+        "street_address": "7504 Elm Forest Rd",
+        "city": "Austin",
+        "state": "TX",
+        "zip_code": "78745",
+        "full_address": "7504 Elm Forest Rd, Austin, TX 78745"
+      },
+      "price": "$497,200",
+      "price_value": 497200,
+      "currency": "USD",
+      "price_per_square_foot": "$299/sqft",
+      "property_type": "SINGLE_FAMILY_HOME",
+      "bedrooms": 3,
+      "bathrooms": 1,
+      "square_footage": "1,658 sqft",
+      "lot_size": "0.44 acres",
+      "tags": [
+        "NEW - 21 HRS AGO",
+        "AUCTION",
+        "0.44 ACRES"
+      ],
+      "primary_photo": {
+        "small": "https://www.trulia.com/pictures/thumbs_3/zillowstatic/fp/9ac6d50f5cc77dd74bea58a3edb69b1e-full.jpg",
+        "medium": "https://www.trulia.com/pictures/thumbs_4/zillowstatic/fp/9ac6d50f5cc77dd74bea58a3edb69b1e-full.jpg",
+        "__typename": "MEDIA_ImageResource",
+        "large": "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/9ac6d50f5cc77dd74bea58a3edb69b1e-full.jpg"
+      },
+      "coordinates": {
+        "latitude": 30.19203,
+        "longitude": -97.80084
       }
     }
   ],
@@ -204,87 +301,228 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "url": "https://example.com/...",
-  "title": "string",
-  "description": "string",
-  "primary_photo": "https://example.com/...",
-  "zpid": "1234567890",
-  "price": 0.0,
-  "zestimate": 0.0,
-  "rent_zestimate": 0.0,
-  "bedrooms": 0.0,
-  "bathrooms": 0.0,
-  "living_area_sqft": 0.0,
-  "year_built": 0.0,
-  "home_type": "string",
-  "home_status": "string",
-  "days_on_zillow": 0.0,
+  "url": "https://www.trulia.com/home/2016-dinsdale-ln-austin-tx-78741-145654947",
+  "title": "2016 Dinsdale Ln, Austin, TX 78741 | MLS# 3500356 | Trulia",
+  "description": "2016 Dinsdale Ln, Austin, TX 78741 is a 1,704 sqft, 2 bed, 2 bath Condo listed for $389,000. Modern 2-story detached condo in the gated Edgewick community just minutes from Downtown Austin, Lady Bird Lake, and South Congress!...",
+  "primary_photo": "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/fc1c6fd07f2d7444b78c9ff0026a96fb-full.jpg",
+  "zpid": "145654947",
+  "price": 389000,
+  "zestimate": 381600,
+  "rent_zestimate": 2457,
+  "bedrooms": 2,
+  "bathrooms": 2,
+  "living_area_sqft": 1704,
+  "year_built": 2016,
+  "home_type": "CONDO",
+  "home_status": "FOR_SALE",
+  "days_on_zillow": 0,
   "address": {
-    "street": "string",
-    "city": "string",
-    "state": "string",
-    "zipcode": "string"
+    "street": "2016 Dinsdale Ln",
+    "city": "Austin",
+    "state": "TX",
+    "zipcode": "78741"
   },
-  "latitude": 0.0,
-  "longitude": 0.0,
+  "latitude": 30.22595977783203,
+  "longitude": -97.73858642578125,
   "photos": [
-    "https://example.com/..."
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/fc1c6fd07f2d7444b78c9ff0026a96fb-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f4f9da9edc64ae66d4b2b7243c6ddb5e-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/0b9914d0405b6d4697bf183b67cf18e0-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e426b4e0547f3128ce67d3e9399be3a4-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/8b68a3a147c688c1c39f7f4384b4bbbb-full.jpg"
   ],
   "price_history": [
-    "string"
+    {
+      "__typename": "HOME_PriceHistoryChangeEvent",
+      "date": "2025-07-11T00:00:00+00:00",
+      "formattedDate": "Jul 11, 2025",
+      "event": "PriceChange",
+      "source": "Zillow Rentals",
+      "mlsLogo": null,
+      "price": {
+        "price": 2800,
+        "formattedPrice": "$2,800",
+        "formattedPriceAbb": "$2.8K",
+        "__typename": "HOME_SinglePrice"
+      },
+      "priceChange": {
+        "priceChangeValue": {
+          "formattedPrice": "$100",
+          "__typename": "HOME_SinglePrice"
+        },
+        "priceChangePercent": -0.034482758620689655,
+        "formattedPriceChangePercent": "3%",
+        "priceChangeDirection": "DOWN",
+        "__typename": "HOME_PriceChange"
+      },
+      "attributes": []
+    },
+    {
+      "__typename": "HOME_PriceHistoryChangeEvent",
+      "date": "2025-06-05T00:00:00+00:00",
+      "formattedDate": "Jun 5, 2025",
+      "event": "PriceChange",
+      "source": "Unlock MLS #6135270",
+      "mlsLogo": null,
+      "price": {
+        "price": 399999,
+        "formattedPrice": "$399,999",
+        "formattedPriceAbb": "$400K",
+        "__typename": "HOME_SinglePrice"
+      },
+      "priceChange": {
+        "priceChangeValue": {
+          "formattedPrice": "$20,001",
+          "__typename": "HOME_SinglePrice"
+        },
+        "priceChangePercent": -0.04762142857142857,
+        "formattedPriceChangePercent": "5%",
+        "priceChangeDirection": "DOWN",
+        "__typename": "HOME_PriceChange"
+      },
+      "attributes": []
+    },
+    {
+      "__typename": "HOME_PriceHistoryChangeEvent",
+      "date": "2025-01-18T00:00:00+00:00",
+      "formattedDate": "Jan 18, 2025",
+      "event": "PriceChange",
+      "source": "Unlock MLS #6135270",
+      "mlsLogo": null,
+      "price": {
+        "price": 399999,
+        "formattedPrice": "$399,999",
+        "formattedPriceAbb": "$400K",
+        "__typename": "HOME_SinglePrice"
+      },
+      "priceChange": {
+        "priceChangeValue": {
+          "formattedPrice": "$30,001",
+          "__typename": "HOME_SinglePrice"
+        },
+        "priceChangePercent": -0.06976976744186046,
+        "formattedPriceChangePercent": "7%",
+        "priceChangeDirection": "DOWN",
+        "__typename": "HOME_PriceChange"
+      },
+      "attributes": []
+    }
   ],
   "tax_history": [
-    "string"
+    {
+      "year": 2025,
+      "taxValue": {
+        "formattedPrice": "$6,961",
+        "__typename": "HOME_SinglePrice"
+      },
+      "totalAssessment": {
+        "formattedPrice": "$340,124",
+        "__typename": "HOME_SinglePrice"
+      },
+      "taxChangeValue": null,
+      "changeValue": null,
+      "__typename": "HOME_Assessments"
+    }
   ],
   "schools_and_neighborhood": {
-    "neighborhood": "string",
+    "neighborhood": "Parker Lane",
     "assigned_schools": [
       {
-        "level": "string",
-        "name": "string",
-        "grades": "string",
-        "distance_miles": 0.0,
-        "greatschools_rating": 0.0
+        "level": "Middle",
+        "name": "Fulmore Middle School",
+        "grades": "",
+        "distance_miles": "19.2 miles",
+        "greatschools_rating": 4
+      },
+      {
+        "level": "Elementary",
+        "name": "Linder Elementary School",
+        "grades": "",
+        "distance_miles": "0.1 miles",
+        "greatschools_rating": 2
       }
     ],
     "shopping_centers": [
       {
-        "name": "string",
-        "distance": "string",
-        "drive_time": "string"
+        "name": "Shopping center (Austin)",
+        "distance": "10.7 miles",
+        "drive_time": "24 min drive"
+      },
+      {
+        "name": "Twin Oaks Shopping Center (Austin)",
+        "distance": "1.2 miles",
+        "drive_time": "3 min drive"
       }
     ],
-    "walk_score": 0.0,
-    "transit_score": 0.0,
-    "bike_score": 0.0,
-    "flood_hazard_score": "string"
+    "walk_score": null,
+    "transit_score": null,
+    "bike_score": null,
+    "flood_hazard_score": null
   },
   "schools": [
-    "string"
+    {
+      "level": "Middle",
+      "name": "Fulmore Middle School",
+      "grades": "",
+      "distance_miles": "19.2 miles",
+      "greatschools_rating": 4
+    },
+    {
+      "level": "Elementary",
+      "name": "Linder Elementary School",
+      "grades": "",
+      "distance_miles": "0.1 miles",
+      "greatschools_rating": 2
+    },
+    {
+      "level": "High",
+      "name": "Travis High School",
+      "grades": "",
+      "distance_miles": "15.5 miles",
+      "greatschools_rating": 1
+    }
   ],
-  "neighborhood": "string",
+  "neighborhood": "Parker Lane",
   "shopping_centers": [
-    "string"
+    {
+      "name": "Shopping center (Austin)",
+      "distance": "10.7 miles",
+      "drive_time": "24 min drive"
+    },
+    {
+      "name": "Twin Oaks Shopping Center (Austin)",
+      "distance": "1.2 miles",
+      "drive_time": "3 min drive"
+    },
+    {
+      "name": "Brodie Oaks Shopping Center (Austin)",
+      "distance": "3.4 miles",
+      "drive_time": "7 min drive"
+    }
   ],
-  "hoa_fee": 0.0,
-  "lot_size": "string",
+  "hoa_fee": "$400/Monthly",
+  "lot_size": "1,176 sq ft",
   "heating": [
-    "string"
+    "Central",
+    "Natural Gas"
   ],
   "cooling": [
-    "string"
+    "Central Air"
   ],
   "parking": [
-    "string"
+    "Garage spaces: 1",
+    "Covered spaces: 1",
+    "Parking spaces: 1",
+    "Assigned"
   ],
   "agent": {
-    "name": "string",
-    "phone": "string",
-    "email": "user@example.com",
-    "broker_name": "string",
-    "broker_phone": "string",
-    "mls_id": "1234567890",
-    "mls_name": "string"
+    "name": "Nicholas Bludau",
+    "phone": "+1 555-0100",
+    "email": "",
+    "broker_name": "Austin Marketing + Development",
+    "broker_phone": "+1 555-0100",
+    "mls_id": "3500356",
+    "mls_name": "Unlock MLS"
   },
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",

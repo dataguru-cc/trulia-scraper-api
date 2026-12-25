@@ -1,9 +1,9 @@
 """Trulia scraper API: Scrapy spider example.
 
 Runs DataGuru's Trulia APIs and prints the JSON they return:
-  - Trulia Real Estate Agents: $0.0012 per successful request ($1.20 per 1,000)
-  - Trulia Real Estate Search: $0.0012 per successful request ($1.20 per 1,000)
-  - Trulia Property Details: $0.0022 per successful request ($2.20 per 1,000)
+  - Trulia Real Estate Agents: $0.0008 per successful request ($0.80 per 1,000)
+  - Trulia Real Estate Search: $0.0008 per successful request ($0.80 per 1,000)
+  - Trulia Property Details: $0.0008 per successful request ($0.80 per 1,000)
 
 Setup:
     pip install -r requirements.txt

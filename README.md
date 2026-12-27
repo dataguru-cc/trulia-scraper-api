@@ -46,7 +46,7 @@ Directory of local real estate agents on Trulia with ratings and past sales.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/trulia/agents`
 - Price: $0.0008 per successful request ($0.80 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/trulia-agents/
 - Documentation: https://dataguru.cc/documentation/trulia-agents/
 
@@ -117,7 +117,7 @@ Search homes for sale or rent on Trulia.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/trulia/search`
 - Price: $0.0008 per successful request ($0.80 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/trulia-search/
 - Documentation: https://dataguru.cc/documentation/trulia-search/
 
@@ -276,7 +276,7 @@ Extract home details, price, beds, baths, local crime stats, schools, and neighb
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/trulia/property-details`
 - Price: $0.0008 per successful request ($0.80 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/trulia-property-details/
 - Documentation: https://dataguru.cc/documentation/trulia-property-details/
 
